@@ -1,3 +1,39 @@
 {
-  "alertas": {}
+  "alertas": {
+    "[\"C04\", \"Aviso de vientos de nivel naranja\", \"22/12 11:00\"]": {
+      "edificio": "AD VILA-REAL",
+      "nivel": "NARANJA",
+      "fenomeno": "Aviso de vientos de nivel naranja",
+      "inicio": "22/12 11:00",
+      "fin": "22/12 14:59"
+    },
+    "[\"C05\", \"Aviso de vientos de nivel naranja\", \"22/12 11:00\"]": {
+      "edificio": "AD VINAROZ",
+      "nivel": "NARANJA",
+      "fenomeno": "Aviso de vientos de nivel naranja",
+      "inicio": "22/12 11:00",
+      "fin": "22/12 14:59"
+    },
+    "[\"C03\", \"Aviso de vientos de nivel naranja\", \"22/12 11:00\"]": {
+      "edificio": "ADUANA CASTELLÓN (Base Marítima)",
+      "nivel": "NARANJA",
+      "fenomeno": "Aviso de vientos de nivel naranja",
+      "inicio": "22/12 11:00",
+      "fin": "22/12 14:59"
+    },
+    "[\"C02\", \"Aviso de vientos de nivel naranja\", \"22/12 11:00\"]": {
+      "edificio": "ADUANA CASTELLÓN (Grao)",
+      "nivel": "NARANJA",
+      "fenomeno": "Aviso de vientos de nivel naranja",
+      "inicio": "22/12 11:00",
+      "fin": "22/12 14:59"
+    },
+    "[\"C01\", \"Aviso de vientos de nivel naranja\", \"22/12 11:00\"]": {
+      "edificio": "DELEGACIÓN CASTELLÓN",
+      "nivel": "NARANJA",
+      "fenomeno": "Aviso de vientos de nivel naranja",
+      "inicio": "22/12 11:00",
+      "fin": "22/12 14:59"
+    }
+  }
 }
